@@ -17,7 +17,7 @@ pub struct BattleContext {
     pub sabotage_choices: Pair<SabotagePhaseChoice>,
     pub state: KnownState,
 
-    /// When true, the state will preemtively end games if one player
+    /// When true, the state will preemptively end games if one player
     /// wouldn't be able to win, no matter what they did.
     enable_hopeless_surrenders: bool,
 }
